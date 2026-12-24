@@ -1,4 +1,4 @@
-import{e as z}from"./tape-player.Clm5G_Gk.js";import{e as r}from"./IslandConsoleHub.astro_astro_type_script_index_0_lang.Dyqy06TV.js";import{p as m}from"./sound.CevPWB1g.js";import"./site.2oQ2yeHP.js";import"./motion.CseWOWQ-.js";import"./router.2W7FzLmj.js";import"./prose.Ceq7RY-R.js";const M="lizos-archive-css";function N(){if(typeof document>"u"||document.getElementById(M))return;const t=document.createElement("style");t.id=M,t.textContent=`
+import{e as z}from"./tape-player.Clm5G_Gk.js";import{e as r}from"./IslandConsoleHub.astro_astro_type_script_index_0_lang.DwnelE-4.js";import{p as m}from"./sound.CevPWB1g.js";import"./site.2oQ2yeHP.js";import"./motion.CseWOWQ-.js";import"./router.2W7FzLmj.js";import"./prose.Ceq7RY-R.js";const M="lizos-archive-css";function N(){if(typeof document>"u"||document.getElementById(M))return;const t=document.createElement("style");t.id=M,t.textContent=`
     .lizos-archive {
       display: flex;
       flex-direction: column;
