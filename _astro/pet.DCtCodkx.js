@@ -1,4 +1,4 @@
-import{e as ee,g as ue}from"./tape-player.__Pv33os.js";import{p as De}from"./motion.gp2cn7b3.js";import{p as te}from"./sound.CevPWB1g.js";import"./site.2oQ2yeHP.js";const Le="lizos-pet-styles";function Ue(){if(typeof document>"u"||document.getElementById(Le))return;const a=document.createElement("style");a.id=Le,a.textContent=`
+import{e as ee,g as ue}from"./tape-player.Clm5G_Gk.js";import{p as De}from"./motion.CseWOWQ-.js";import{p as te}from"./sound.CevPWB1g.js";import"./site.2oQ2yeHP.js";const Le="lizos-pet-styles";function Ue(){if(typeof document>"u"||document.getElementById(Le))return;const a=document.createElement("style");a.id=Le,a.textContent=`
 .lizos-pet {
   display: flex;
   flex-direction: column;

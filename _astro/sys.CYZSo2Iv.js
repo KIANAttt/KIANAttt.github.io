@@ -1,4 +1,4 @@
-import{e as o,c as O,a as A,F as u,s as L}from"./tape-player.__Pv33os.js";import{p as i,b as P,t as R,a as F,g as U}from"./sound.CevPWB1g.js";import"./site.2oQ2yeHP.js";import"./motion.gp2cn7b3.js";const V="lizos-sys-css";function H(){if(typeof document>"u"||document.getElementById(V))return;const e=document.createElement("style");e.id=V,e.textContent=`
+import{e as o,c as O,a as A,F as u,s as L}from"./tape-player.Clm5G_Gk.js";import{p as i,b as P,t as R,a as F,g as U}from"./sound.CevPWB1g.js";import"./site.2oQ2yeHP.js";import"./motion.CseWOWQ-.js";const V="lizos-sys-css";function H(){if(typeof document>"u"||document.getElementById(V))return;const e=document.createElement("style");e.id=V,e.textContent=`
     .lizos-sys {
       display: flex;
       flex-direction: column;
